@@ -11,13 +11,13 @@ public class Keyword : IKeyword
 
     [JsonProperty("clicks")]
     [Display("Clicks")]
-    public int Clicks { get; set; }
+    public int? Clicks { get; set; }
 
     [JsonProperty("cpc")]
     [Display("Cost per click")]
-    public int CostPerClick { get; set; }
+    public int? CostPerClick { get; set; }
 
     [JsonProperty("cps")]
     [Display("Clicks per search")]
-    public double ClicksPerSearch { get; set; }
+    public double? ClicksPerSearch { get; set; }
 }
