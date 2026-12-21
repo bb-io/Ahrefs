@@ -11,5 +11,5 @@ public class VolumeByCountry
 
     [JsonProperty("volume")]
     [Display("Volume")]
-    public int Volume { get; set; }
+    public int? Volume { get; set; }
 }
